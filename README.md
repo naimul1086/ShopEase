@@ -16,7 +16,7 @@ A modern Android e-commerce application built with **Java** and **MVVM Clean Arc
 - 🔍 Product detail page with image slider
 - 🛒 Cart functionality with Room Database
 - 📡 Retrofit2 for network calls
-- 🖼️ Glide for efficient image loading
+- 🖼️ Picasso for efficient image loading
 - 💾 Offline support with local caching
 - 🌙 Dark / Light mode support
 - 🚀 SplashScreen API (AndroidX)
@@ -47,7 +47,7 @@ app/
 | Language | Java |
 | Architecture | MVVM + Repository Pattern |
 | Networking | Retrofit2 + Gson |
-| Image Loading | Glide + Picasso |
+| Image Loading | Picasso |
 | Local DB | Room Database |
 | Auth | Firebase Authentication |
 | Navigation | Fragment + BottomNavigationView |
@@ -87,9 +87,10 @@ Detail:   GET /products/{id}
 ## 📬 Contact
 
 **Naimul Islam**  
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naimul1086)
-[![GitHub](https://img.shields.io/badge/GitHub-naimul1086-black?style=flat-square&logo=github)](https://github.com/naimul1086)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naimulislam1086@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naimul1086)
 
 
 ---
