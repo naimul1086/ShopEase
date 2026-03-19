@@ -1,4 +1,4 @@
-package com.example.myapplication;
+package com.example.myapplication.Adapter;
 
 import android.content.Context;
 import android.content.Intent;
@@ -13,6 +13,9 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.myapplication.View.DetailActivity;
+import com.example.myapplication.Model.ProductsItem;
+import com.example.myapplication.R;
 import com.squareup.picasso.Picasso;
 
 import java.io.Serializable;
@@ -52,7 +55,7 @@ public class ProductAdapter extends RecyclerView.Adapter<ProductAdapter.Viewhold
 
         holder.itemView.setOnClickListener(v -> {
             Intent intent = new Intent(context, DetailActivity.class);
-            intent.putExtra("product", (Serializable) currentItem);
+            intent.putExtra("product",(Parcelable) currentItem);
             context.startActivity(intent);
         });
     }

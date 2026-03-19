@@ -1,4 +1,4 @@
-package com.example.myapplication;
+package com.example.myapplication.View;
 
 import android.os.Bundle;
 import android.os.Handler;
@@ -9,6 +9,10 @@ import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
 import androidx.viewpager2.widget.ViewPager2;
+
+import com.example.myapplication.Adapter.ImageSliderAdapter;
+import com.example.myapplication.Model.ProductsItem;
+import com.example.myapplication.R;
 
 import me.relex.circleindicator.CircleIndicator3;
 
@@ -42,7 +46,7 @@ public class DetailActivity extends AppCompatActivity {
             getSupportActionBar().setDisplayShowHomeEnabled(true);
         }
 
-        // Views bind
+
         viewPager           = findViewById(R.id.viewPager);
         indicator           = findViewById(R.id.indicator);
         detailTitle         = findViewById(R.id.detailTitle);
@@ -63,27 +67,27 @@ public class DetailActivity extends AppCompatActivity {
         detailSku           = findViewById(R.id.detailSku);
         detailMinOrder      = findViewById(R.id.detailMinOrder);
 
-        // Intent থেকে product নাও
+
         ProductsItem item;
         if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.TIRAMISU) {
-            item = getIntent().getSerializableExtra("product", ProductsItem.class);
+            item = getIntent().getParcelableExtra("product", ProductsItem.class);
         } else {
-            item = (ProductsItem) getIntent().getSerializableExtra("product");
+            item = (ProductsItem) getIntent().getParcelableExtra("product");
         }
         if (item == null) return;
 
-        // Toolbar title = product name
+
         if (getSupportActionBar() != null) {
             getSupportActionBar().setTitle(item.getTitle());
         }
 
-        // Image Slider
+
         images = item.getImages();
         ImageSliderAdapter sliderAdapter = new ImageSliderAdapter(this, images);
         viewPager.setAdapter(sliderAdapter);
         indicator.setViewPager(viewPager);
 
-        // Auto Scroll
+
         Runnable autoScroll = new Runnable() {
             @Override
             public void run() {
@@ -95,7 +99,7 @@ public class DetailActivity extends AppCompatActivity {
         };
         autoScrollHandler.postDelayed(autoScroll, 3000);
 
-        // Manual swipe
+
         viewPager.registerOnPageChangeCallback(new ViewPager2.OnPageChangeCallback() {
             @Override
             public void onPageSelected(int position) {

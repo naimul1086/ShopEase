@@ -45,4 +45,13 @@ dependencies {
     implementation("com.squareup.picasso:picasso:2.8")
     implementation("me.relex:circleindicator:2.1.6")
     implementation("com.google.android.material:material:1.12.0")
+    // ViewModel & LiveData (MVVM)
+    implementation("androidx.lifecycle:lifecycle-viewmodel:2.8.7")
+    implementation("androidx.lifecycle:lifecycle-livedata:2.8.7")
+    implementation("androidx.lifecycle:lifecycle-runtime:2.8.7")
+
+    // Activity KTX — ViewModelProvider
+    implementation("androidx.activity:activity:1.9.3")
+
+
 }

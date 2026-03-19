@@ -1,4 +1,4 @@
-package com.example.myapplication;
+package com.example.myapplication.View;
 
 import android.os.Bundle;
 import android.util.Log;
@@ -8,8 +8,18 @@ import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
+import androidx.lifecycle.ViewModelProvider;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
+
+import com.example.myapplication.Adapter.ProductAdapter;
+import com.example.myapplication.Model.ProductsItem;
+import com.example.myapplication.Model.ResponseData;
+import com.example.myapplication.Network.ProductApi;
+import com.example.myapplication.Network.RetrofitClient;
+import com.example.myapplication.R;
+import com.example.myapplication.ViewModel.ProductViewModel;
+
 import java.util.List;
 import retrofit2.Call;
 import retrofit2.Callback;
@@ -19,6 +29,8 @@ import retrofit2.Retrofit;
 public class ProductFragment extends Fragment {
 
     RecyclerView recyclerView;
+    ProductViewModel productViewModel;
+    ProductAdapter productAdapter;
 
     @Nullable
     @Override
@@ -34,24 +46,17 @@ public class ProductFragment extends Fragment {
 
         recyclerView = view.findViewById(R.id.productView);
         recyclerView.setLayoutManager(new LinearLayoutManager(getContext()));
-
-        Retrofit retrofit = new RetrofitClient().getClient();
-        ProductApi productApi = retrofit.create(ProductApi.class);
-
-        productApi.getProducts().enqueue(new Callback<ResponseData>() {
-            @Override
-            public void onResponse(Call<ResponseData> call, Response<ResponseData> response) {
-                if (response.isSuccessful() && response.body() != null) {
-                    List<ProductsItem> productsItems = response.body().getProducts();
-                    ProductAdapter adapter = new ProductAdapter(getContext(), productsItems);
-                    recyclerView.setAdapter(adapter);
-                }
+        productViewModel = new ViewModelProvider(this).get(ProductViewModel.class);
+        productViewModel.getProducts().observe(getViewLifecycleOwner(),productsItems -> {
+            if(productsItems!=null){
+                productAdapter=new ProductAdapter(getContext(),productsItems);
+                recyclerView.setAdapter(productAdapter);
+                Log.d("ProductFragment", "Products loaded: " + productsItems.size());
             }
-
-            @Override
-            public void onFailure(Call<ResponseData> call, Throwable t) {
-                Log.e("ProductFragment", t.getMessage());
-            }
+            else Log.e("ProductFragment", "Products list is null");
         });
+
+
+
     }
 }

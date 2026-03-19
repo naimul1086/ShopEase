@@ -16,7 +16,7 @@
 
 
         <activity
-            android:name=".SplashActivity"
+            android:name=".View.SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -25,11 +25,11 @@
         </activity>
 
         <activity
-            android:name=".MainActivity"
+            android:name=".View.MainActivity"
             android:exported="false"
             android:configChanges="uiMode|orientation|screenSize"/>
 
-        <activity android:name=".DetailActivity" />
+        <activity android:name=".View.DetailActivity" />
 
     </application>
 
