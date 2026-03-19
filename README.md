@@ -47,7 +47,7 @@ app/
 | Language | Java |
 | Architecture | MVVM + Repository Pattern |
 | Networking | Retrofit2 + Gson |
-| Image Loading | Glide |
+| Image Loading | Glide + Picasso |
 | Local DB | Room Database |
 | Auth | Firebase Authentication |
 | Navigation | Fragment + BottomNavigationView |
@@ -91,4 +91,4 @@ Detail:   GET /products/{id}
 
 ---
 
-<p align="center">Made with ❤️ in Bangladesh</p>
+<p align="center">Made with ❤️ By Naimul Islam From NUB</p>
