@@ -87,8 +87,11 @@ Detail:   GET /products/{id}
 ## 📬 Contact
 
 **Naimul Islam**  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naimul1086)
 [![GitHub](https://img.shields.io/badge/GitHub-naimul1086-black?style=flat-square&logo=github)](https://github.com/naimul1086)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naimulislam1086@gmail.com)
+
 
 ---
 
-<p align="center">Made with ❤️ By Naimul Islam From NUB</p>
+<p align="center">Made with ❤️ By Naimul Islam From Northern University Bangladesh</p>
