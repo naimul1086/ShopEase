@@ -1,11 +1,10 @@
-package com.example.myapplication.ViewModel;
+package com.example.shopease.ViewModel;
 
 import androidx.lifecycle.LiveData;
-import androidx.lifecycle.MutableLiveData;
 import androidx.lifecycle.ViewModel;
 
-import com.example.myapplication.Model.ProductsItem;
-import com.example.myapplication.Repository.ProductRepo;
+import com.example.shopease.Model.ProductsItem;
+import com.example.shopease.Repository.ProductRepo;
 
 import java.util.List;
 

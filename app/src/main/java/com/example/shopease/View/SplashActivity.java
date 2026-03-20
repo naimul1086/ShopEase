@@ -1,4 +1,4 @@
-package com.example.myapplication.View;
+package com.example.shopease.View;
 
 import android.animation.AnimatorSet;
 import android.animation.ObjectAnimator;
@@ -13,7 +13,7 @@ import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.example.myapplication.R;
+import com.example.shopease.R;
 
 public class SplashActivity extends AppCompatActivity {
 

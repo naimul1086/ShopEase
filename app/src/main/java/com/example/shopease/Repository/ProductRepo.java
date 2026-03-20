@@ -1,14 +1,14 @@
-package com.example.myapplication.Repository;
+package com.example.shopease.Repository;
 
 import android.util.Log;
 
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 
-import com.example.myapplication.Model.ProductsItem;
-import com.example.myapplication.Model.ResponseData;
-import com.example.myapplication.Network.ProductApi;
-import com.example.myapplication.Network.RetrofitClient;
+import com.example.shopease.Model.ProductsItem;
+import com.example.shopease.Model.ResponseData;
+import com.example.shopease.Network.ProductApi;
+import com.example.shopease.Network.RetrofitClient;
 
 import java.util.List;
 

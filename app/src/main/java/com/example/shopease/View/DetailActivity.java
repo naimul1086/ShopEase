@@ -1,4 +1,4 @@
-package com.example.myapplication.View;
+package com.example.shopease.View;
 
 import android.os.Bundle;
 import android.os.Handler;
@@ -10,9 +10,9 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
 import androidx.viewpager2.widget.ViewPager2;
 
-import com.example.myapplication.Adapter.ImageSliderAdapter;
-import com.example.myapplication.Model.ProductsItem;
-import com.example.myapplication.R;
+import com.example.shopease.Adapter.ImageSliderAdapter;
+import com.example.shopease.Model.ProductsItem;
+import com.example.shopease.R;
 
 import me.relex.circleindicator.CircleIndicator3;
 

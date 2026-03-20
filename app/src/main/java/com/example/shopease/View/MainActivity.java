@@ -1,4 +1,4 @@
-package com.example.myapplication.View;
+package com.example.shopease.View;
 
 import android.os.Bundle;
 import android.view.Window;
@@ -7,7 +7,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
 import androidx.fragment.app.Fragment;
 
-import com.example.myapplication.R;
+import com.example.shopease.R;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 
 public class MainActivity extends AppCompatActivity {

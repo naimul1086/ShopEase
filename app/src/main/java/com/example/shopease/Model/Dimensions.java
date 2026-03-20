@@ -1,4 +1,4 @@
-package com.example.myapplication.Model;
+package com.example.shopease.Model;
 
 import android.os.Parcel;
 import android.os.Parcelable;

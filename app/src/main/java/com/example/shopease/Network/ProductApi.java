@@ -1,6 +1,6 @@
-package com.example.myapplication.Network;
+package com.example.shopease.Network;
 
-import com.example.myapplication.Model.ResponseData;
+import com.example.shopease.Model.ResponseData;
 
 import retrofit2.Call;
 import retrofit2.http.GET;

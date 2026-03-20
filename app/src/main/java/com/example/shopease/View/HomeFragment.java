@@ -1,11 +1,11 @@
-package com.example.myapplication.View;
+package com.example.shopease.View;
 
 import android.os.Bundle;
 import android.view.*;
 import androidx.annotation.*;
 import androidx.fragment.app.Fragment;
 
-import com.example.myapplication.R;
+import com.example.shopease.R;
 
 public class HomeFragment extends Fragment {
 

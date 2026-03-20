@@ -1,4 +1,4 @@
-package com.example.myapplication.Adapter;
+package com.example.shopease.Adapter;
 
 import android.content.Context;
 import android.content.Intent;
@@ -13,12 +13,11 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.example.myapplication.View.DetailActivity;
-import com.example.myapplication.Model.ProductsItem;
-import com.example.myapplication.R;
+import com.example.shopease.View.DetailActivity;
+import com.example.shopease.Model.ProductsItem;
+import com.example.shopease.R;
 import com.squareup.picasso.Picasso;
 
-import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.List;
 

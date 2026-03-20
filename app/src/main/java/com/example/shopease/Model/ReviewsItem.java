@@ -1,11 +1,9 @@
-package com.example.myapplication.Model;
+package com.example.shopease.Model;
 
 import android.os.Parcel;
 import android.os.Parcelable;
 
 import androidx.annotation.NonNull;
-
-import java.io.Serializable;
 
 public class ReviewsItem implements Parcelable {
 	private String date;

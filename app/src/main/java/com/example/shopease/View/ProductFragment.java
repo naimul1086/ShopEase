@@ -1,4 +1,4 @@
-package com.example.myapplication.View;
+package com.example.shopease.View;
 
 import android.os.Bundle;
 import android.util.Log;
@@ -12,19 +12,9 @@ import androidx.lifecycle.ViewModelProvider;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.example.myapplication.Adapter.ProductAdapter;
-import com.example.myapplication.Model.ProductsItem;
-import com.example.myapplication.Model.ResponseData;
-import com.example.myapplication.Network.ProductApi;
-import com.example.myapplication.Network.RetrofitClient;
-import com.example.myapplication.R;
-import com.example.myapplication.ViewModel.ProductViewModel;
-
-import java.util.List;
-import retrofit2.Call;
-import retrofit2.Callback;
-import retrofit2.Response;
-import retrofit2.Retrofit;
+import com.example.shopease.Adapter.ProductAdapter;
+import com.example.shopease.R;
+import com.example.shopease.ViewModel.ProductViewModel;
 
 public class ProductFragment extends Fragment {
 
